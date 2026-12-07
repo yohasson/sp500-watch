@@ -12,7 +12,7 @@
 | 1 | **WSM** Williams-Sonoma, Inc. | Consumer Discretionary | Kept | Weak last month (bounce-back candidate); Weak last week (bounce-back candidate) |
 | 2 | **ROST** Ross Stores | Consumer Discretionary | New | Weak last week (bounce-back candidate); Weak last month (bounce-back candidate) |
 | 3 | **EBAY** eBay Inc. | Consumer Discretionary | New | Weak last month (bounce-back candidate); Strong 12-month trend |
-| 4 | **FRT** Federal Realty Investment Trust | Real Estate | New | Calm, steady price; Strong 12-month trend |
+| 4 | **FRT** Federal Realty Investment Trust | Real Estate | New | Calm, steady price; Less sensitive to market swings |
 | 5 | **ELV** Elevance Health | Health Care | New | Weak last month (bounce-back candidate); Strong 12-month trend |
 | 6 | **REG** Regency Centers | Real Estate | New | Calm, steady price; Less sensitive to market swings |
 | 7 | **KIM** Kimco Realty | Real Estate | New | Calm, steady price; Near its 52-week high |
@@ -24,8 +24,8 @@
 
 ## How much to trust this
 
-- In a hypothetical replay of 206 past weeks (2022-12-09 to 2026-11-27), the list beat the S&P 500 by +0.03% a week on average before costs (-0.02% after costs at a $0-commission broker).
-- It beat the index in 50% of weeks. The worst stretch was -20% behind the index.
-- Strength of evidence: t = 0.4 (2 or more is convincing). At this pace proving it would take ~85 years.
+- In a hypothetical replay of 206 past weeks (2022-12-09 to 2026-11-27), the list beat the S&P 500 by -0.05% a week on average before costs (-0.09% after costs at a $0-commission broker).
+- It beat the index in 53% of weeks. The worst stretch was -29% behind the index.
+- Strength of evidence: t = 0.5 (2 or more is convincing). At this pace proving it would take ~59 years.
 
 _Research output, not financial advice. Paper-trade first._
