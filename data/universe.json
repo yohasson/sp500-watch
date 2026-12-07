@@ -1,5 +1,5 @@
 {
-"fetched_utc": "2026-12-05T02:56:42",
+"fetched_utc": "2026-12-07T12:04:18",
 "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
 "members": {
 "MMM": {
@@ -49,13 +49,6 @@
 "sector": "Information Technology",
 "sub_industry": "Semiconductors",
 "start": "2017-03-20",
-"end": null
-},
-"AES": {
-"name": "AES Corporation",
-"sector": "Utilities",
-"sub_industry": "Independent Power Producers & Energy Traders",
-"start": "1998-10-02",
 "end": null
 },
 "AFL": {
@@ -434,13 +427,6 @@
 "sector": "Consumer Discretionary",
 "sub_industry": "Computer & Electronics Retail",
 "start": "1999-06-29",
-"end": null
-},
-"TECH": {
-"name": "Bio-Techne",
-"sector": "Health Care",
-"sub_industry": "Life Sciences Tools & Services",
-"start": "2021-08-30",
 "end": null
 },
 "BIIB": {
@@ -2760,6 +2746,13 @@
 "start": "2025-09-22",
 "end": null
 },
+"RKT": {
+"name": "Rocket Companies",
+"sector": "Financials",
+"sub_industry": "Commercial & Residential Mortgage Finance",
+"start": "2026-12-04",
+"end": null
+},
 "ROK": {
 "name": "Rockwell Automation",
 "sector": "Industrials",
@@ -2856,6 +2849,13 @@
 "sector": "Information Technology",
 "sub_industry": "Systems Software",
 "start": "2019-11-21",
+"end": null
+},
+"SN": {
+"name": "SharkNinja",
+"sector": "Consumer Discretionary",
+"sub_industry": "Household Appliances",
+"start": "2026-12-02",
 "end": null
 },
 "SHW": {
@@ -3525,6 +3525,20 @@
 }
 },
 "removed": {
+"TECH": {
+"name": "Bio-Techne",
+"sector": "Unknown",
+"sub_industry": "",
+"start": null,
+"end": "2026-12-04"
+},
+"AES": {
+"name": "AES Corporation",
+"sector": "Unknown",
+"sub_industry": "",
+"start": null,
+"end": "2026-12-02"
+},
 "KVUE": {
 "name": "Kenvue",
 "sector": "Unknown",
