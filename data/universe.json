@@ -1,5 +1,5 @@
 {
-"fetched_utc": "2026-12-15T15:29:37",
+"fetched_utc": "2026-12-15T22:06:57",
 "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
 "members": {
 "MMM": {
@@ -5373,7 +5373,7 @@
 "start": null,
 "end": "2013-12-10"
 },
-"JCP |": {
+"JCP": {
 "name": "JCPenney",
 "sector": "Unknown",
 "sub_industry": "",
