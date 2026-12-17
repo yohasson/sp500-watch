@@ -24,8 +24,8 @@
 
 ## How much to trust this
 
-- In a hypothetical replay of 207 past weeks (2022-12-09 to 2026-12-04), the list beat the S&P 500 by +0.00% a week on average before costs (-0.04% after costs at a $0-commission broker).
-- It beat the index in 50% of weeks. The worst stretch was -23% behind the index.
-- Strength of evidence: t = 0.5 (2 or more is convincing). At this pace proving it would take ~79 years.
+- In a hypothetical replay of 207 past weeks (2022-12-09 to 2026-12-04), the list beat the S&P 500 by +0.02% a week on average before costs (-0.02% after costs at a $0-commission broker).
+- It beat the index in 51% of weeks. The worst stretch was -23% behind the index.
+- Strength of evidence: t = 0.5 (2 or more is convincing). At this pace proving it would take ~66 years.
 
 _Research output, not financial advice. Paper-trade first._
