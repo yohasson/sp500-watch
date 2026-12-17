@@ -2,30 +2,30 @@
 
 **Unproven edge — paper trading only.**
 
-**Data as of:** 2026-12-15 close · **Holding window:** buy at the open on 2026-12-10, sell at the close on 2026-12-16
-**Market mood:** Nervous (VIX 25.4) · Volatility is elevated; expect bigger daily swings.
+**Data as of:** 2026-12-16 close · **Holding window:** buy at the open on 2026-12-17, sell at the close on 2026-12-23
+**Market mood:** Nervous (VIX 23.8) · Volatility is elevated; expect bigger daily swings.
 
 ## The 10 picks (equal amounts)
 
 | # | Stock | Sector | Status | Main signals |
 |---|---|---|---|---|
-| 1 | **ROST** Ross Stores | Consumer Discretionary | Kept | Weak last month (bounce-back candidate) |
-| 2 | **PNC** PNC Financial Services | Financials | Kept | Weak last month (bounce-back candidate); Calm, steady price |
-| 3 | **NTRS** Northern Trust | Financials | New | Weak last week (bounce-back candidate); Lagged its sector last week |
-| 4 | **FDX** FedEx | Industrials | New | Strong 12-month trend; Weak last month (bounce-back candidate) |
-| 5 | **SWK** Stanley Black & Decker | Industrials | New | Lagged its sector last week; Weak last week (bounce-back candidate) |
-| 6 | **C** Citigroup | Financials | New | Weak last month (bounce-back candidate); Weak last week (bounce-back candidate) |
-| 7 | **AMD** Advanced Micro Devices | Information Technology | New | Strong 12-month trend; Weak last month (bounce-back candidate) |
-| 8 | **Q** Qnity Electronics | Information Technology | New | Strong 12-month trend; Weak last month (bounce-back candidate) |
-| 9 | **INTC** Intel | Information Technology | New | Strong 12-month trend; Lagged its sector last week |
-| 10 | **CRL** Charles River Laboratories | Health Care | New | Strong 6-month trend; Strong 12-month trend |
+| 1 | **FDX** FedEx | Industrials | Kept | Strong 12-month trend; Weak last month (bounce-back candidate) |
+| 2 | **SWK** Stanley Black & Decker | Industrials | Kept | Strong 12-month trend; Weak last week (bounce-back candidate) |
+| 3 | **PNC** PNC Financial Services | Financials | Kept | Weak last month (bounce-back candidate); Calm, steady price |
+| 4 | **BEN** Franklin Resources | Financials | New | Strong 12-month trend; Weak last week (bounce-back candidate) |
+| 5 | **NUE** Nucor | Materials | New | Strong 12-month trend; Weak last week (bounce-back candidate) |
+| 6 | **PPG** PPG Industries | Materials | New | Weak last week (bounce-back candidate) |
+| 7 | **MAS** Masco | Industrials | New | Weak last week (bounce-back candidate); Lagged its sector last week |
+| 8 | **EOG** EOG Resources | Energy | New | Less sensitive to market swings; Weak last week (bounce-back candidate) |
+| 9 | **CVX** Chevron Corporation | Energy | New | Less sensitive to market swings; Strong 12-month trend |
+| 10 | **OXY** Occidental Petroleum | Energy | New | Less sensitive to market swings; Weak last week (bounce-back candidate) |
 
-**Exit (left the top 50):** EBAY, RF, WSM, FRT, KIM, DVA, ELV, REG
+**Exit (left the top 50):** INTC, NTRS, C, AMD, Q, CRL, ROST
 
 ## How much to trust this
 
-- In a hypothetical replay of 207 past weeks (2022-12-09 to 2026-12-04), the list beat the S&P 500 by +0.02% a week on average before costs (-0.02% after costs at a $0-commission broker).
-- It beat the index in 51% of weeks. The worst stretch was -23% behind the index.
-- Strength of evidence: t = 0.5 (2 or more is convincing). At this pace proving it would take ~66 years.
+- In a hypothetical replay of 207 past weeks (2022-12-09 to 2026-12-04), the list beat the S&P 500 by -0.02% a week on average before costs (-0.06% after costs at a $0-commission broker).
+- It beat the index in 49% of weeks. The worst stretch was -24% behind the index.
+- Strength of evidence: t = 0.4 (2 or more is convincing). At this pace proving it would take ~88 years.
 
 _Research output, not financial advice. Paper-trade first._
