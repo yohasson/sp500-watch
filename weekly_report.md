@@ -3,14 +3,14 @@
 **Unproven edge — paper trading only.**
 
 **Data as of:** 2026-12-17 close · **Holding window:** buy at the open on 2026-12-17, sell at the close on 2026-12-23
-**Market mood:** Normal (VIX 21.2) · Volatility is in its usual range.
+**Market mood:** Normal (VIX 20.4) · Volatility is in its usual range.
 
 ## The 10 picks (equal amounts)
 
 | # | Stock | Sector | Status | Main signals |
 |---|---|---|---|---|
-| 1 | **FDX** FedEx | Industrials | Kept | Strong 12-month trend; Calm, steady price |
-| 2 | **SWK** Stanley Black & Decker | Industrials | Kept | Weak last month (bounce-back candidate); Strong 12-month trend |
+| 1 | **FDX** FedEx | Industrials | Kept | Strong 12-month trend; Weak last month (bounce-back candidate) |
+| 2 | **SWK** Stanley Black & Decker | Industrials | Kept | Strong 12-month trend; Weak last month (bounce-back candidate) |
 | 3 | **PNC** PNC Financial Services | Financials | Kept | Weak last month (bounce-back candidate); Calm, steady price |
 | 4 | **BEN** Franklin Resources | Financials | New | Strong 12-month trend; Weak last month (bounce-back candidate) |
 | 5 | **NUE** Nucor | Materials | New | Strong 12-month trend; Near its 52-week high |
@@ -24,8 +24,8 @@
 
 ## How much to trust this
 
-- In a hypothetical replay of 207 past weeks (2022-12-09 to 2026-12-04), the list beat the S&P 500 by -0.02% a week on average before costs (-0.06% after costs at a $0-commission broker).
-- It beat the index in 49% of weeks. The worst stretch was -25% behind the index.
-- Strength of evidence: t = 0.4 (2 or more is convincing). At this pace proving it would take ~87 years.
+- In a hypothetical replay of 207 past weeks (2022-12-09 to 2026-12-04), the list beat the S&P 500 by -0.01% a week on average before costs (-0.06% after costs at a $0-commission broker).
+- It beat the index in 49% of weeks. The worst stretch was -23% behind the index.
+- Strength of evidence: t = 0.5 (2 or more is convincing). At this pace proving it would take ~76 years.
 
 _Research output, not financial advice. Paper-trade first._
