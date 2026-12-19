@@ -3,7 +3,7 @@
 **Unproven edge — paper trading only.**
 
 **Data as of:** 2026-12-18 close · **Holding window:** buy at the open on 2026-12-17, sell at the close on 2026-12-23
-**Market mood:** Normal (VIX 18.8) · Volatility is in its usual range.
+**Market mood:** Normal (VIX 17.4) · Volatility is in its usual range.
 
 ## The 10 picks (equal amounts)
 
@@ -24,8 +24,8 @@
 
 ## How much to trust this
 
-- In a hypothetical replay of 208 past weeks (2022-12-09 to 2026-12-11), the list beat the S&P 500 by +0.04% a week on average before costs (-0.00% after costs at a $0-commission broker).
+- In a hypothetical replay of 208 past weeks (2022-12-09 to 2026-12-11), the list beat the S&P 500 by +0.03% a week on average before costs (-0.02% after costs at a $0-commission broker).
 - It beat the index in 52% of weeks. The worst stretch was -20% behind the index.
-- Strength of evidence: t = 0.6 (2 or more is convincing). At this pace proving it would take ~53 years.
+- Strength of evidence: t = 0.6 (2 or more is convincing). At this pace proving it would take ~43 years.
 
 _Research output, not financial advice. Paper-trade first._
