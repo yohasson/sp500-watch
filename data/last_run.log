@@ -1,84 +1,84 @@
 [universe] 503 current members, 362 removed tickers with dates
-$GPS: No data found, symbol may be delisted
-$WLTW: No data found, symbol may be delisted
-$FBHS: No data found, symbol may be delisted
-$FRC: No data found, symbol may be delisted
-$ADS: No data found, symbol may be delisted
 $HFC: No data found, symbol may be delisted
+$GPS: No data found, symbol may be delisted
+$ADS: No data found, symbol may be delisted
+$FRC: No data found, symbol may be delisted
+$FBHS: No data found, symbol may be delisted
+$WLTW: No data found, symbol may be delisted
 
 6 Failed downloads:
-['GPS', 'WLTW', 'FBHS', 'FRC', 'ADS', 'HFC']: No data found, symbol may be delisted
-[data] yfinance 100/629 -> 100 ok
-[data] yfinance 200/629 -> 200 ok
-[data] yfinance 300/629 -> 300 ok
-[data] yfinance 400/629 -> 400 ok
-[data] yfinance 500/629 -> 500 ok
-$HBI: possibly delisted; no price data found  (period=3mo)
-$IPG: possibly delisted; no price data found  (period=3mo)
-$XLNX: No data found, symbol may be delisted
-$DFS: No data found, symbol may be delisted
-$DISCA: No data found, symbol may be delisted
-$ABMD: No data found, symbol may be delisted
-$K: possibly delisted; no price data found  (period=3mo)
-$CTLT: No data found, symbol may be delisted
-$VAR: No data found, symbol may be delisted
-$PBCT: No data found, symbol may be delisted
-$TWTR: No data found, symbol may be delisted
-$HOLX: No data found, symbol may be delisted
-$SEE: possibly delisted; no price data found  (period=3mo)
-$DISCK: No data found, symbol may be delisted
-$SIVB: No data found, symbol may be delisted
-$DAY: No data found, symbol may be delisted
-$MRO: No data found, symbol may be delisted
-$CMA: possibly delisted; no price data found  (period=3mo)
-$FLIR: No data found, symbol may be delisted
-$CERN: No data found, symbol may be delisted
-$CTXS: No data found, symbol may be delisted
-$KSU: No data found, symbol may be delisted
-$DRE: No data found, symbol may be delisted
-$CTRA: possibly delisted; no price data found  (period=3mo)
+['HFC', 'GPS', 'ADS', 'FRC', 'FBHS', 'WLTW']: No data found, symbol may be delisted
+[data] yfinance 100/626 -> 100 ok
+[data] yfinance 200/626 -> 200 ok
+[data] yfinance 300/626 -> 300 ok
+[data] yfinance 400/626 -> 400 ok
+[data] yfinance 500/626 -> 500 ok
 $HES: No data found, symbol may be delisted
+$DFS: No data found, symbol may be delisted
+$KSU: No data found, symbol may be delisted
+$IPG: possibly delisted; no price data found  (period=3mo)
+$VAR: No data found, symbol may be delisted
+$SIVB: No data found, symbol may be delisted
+$WBA: No data found, symbol may be delisted
+$ALXN: No data found, symbol may be delisted
+$XLNX: No data found, symbol may be delisted
+$CTXS: No data found, symbol may be delisted
+$PBCT: No data found, symbol may be delisted
 $JNPR: No data found, symbol may be delisted
 $NLSN: No data found, symbol may be delisted
-$ALXN: No data found, symbol may be delisted
-$DISH: No data found, symbol may be delisted
-$MXIM: No data found, symbol may be delisted
-$AVB: possibly delisted; no price data found  (period=3mo)
-$ATVI: No data found, symbol may be delisted
+$K: possibly delisted; no price data found  (period=3mo)
+$HBI: possibly delisted; no price data found  (period=3mo)
+$CTRA: possibly delisted; no price data found  (period=3mo)
+$MRO: No data found, symbol may be delisted
+$ABMD: No data found, symbol may be delisted
+$CMA: possibly delisted; no price data found  (period=3mo)
+$CTLT: No data found, symbol may be delisted
 $EA: possibly delisted; no price data found  (period=3mo)
-$LEG: possibly delisted; no price data found  (period=3mo)
-$WBA: No data found, symbol may be delisted
 $PXD: No data found, symbol may be delisted
+$ATVI: No data found, symbol may be delisted
+$DISCA: No data found, symbol may be delisted
+$FLIR: No data found, symbol may be delisted
+$TWTR: No data found, symbol may be delisted
+$HOLX: No data found, symbol may be delisted
+$DISCK: No data found, symbol may be delisted
+$LEG: possibly delisted; no price data found  (period=3mo)
+$SEE: possibly delisted; no price data found  (period=3mo)
+$DRE: No data found, symbol may be delisted
+$DISH: No data found, symbol may be delisted
+$DAY: No data found, symbol may be delisted
+$AVB: possibly delisted; no price data found  (period=3mo)
+$CERN: No data found, symbol may be delisted
+$MXIM: No data found, symbol may be delisted
 
 36 Failed downloads:
-['HBI', 'IPG', 'K', 'SEE', 'CMA', 'CTRA', 'AVB', 'EA', 'LEG']: possibly delisted; no price data found  (period=3mo)
-['XLNX', 'DFS', 'DISCA', 'ABMD', 'CTLT', 'VAR', 'PBCT', 'TWTR', 'HOLX', 'DISCK', 'SIVB', 'DAY', 'MRO', 'FLIR', 'CERN', 'CTXS', 'KSU', 'DRE', 'HES', 'JNPR', 'NLSN', 'ALXN', 'DISH', 'MXIM', 'ATVI', 'WBA', 'PXD']: No data found, symbol may be delisted
-[data] yfinance 600/629 -> 564 ok
-$RTN: No data found, symbol may be delisted
-$ETFC: No data found, symbol may be delisted
+['HES', 'DFS', 'KSU', 'VAR', 'SIVB', 'WBA', 'ALXN', 'XLNX', 'CTXS', 'PBCT', 'JNPR', 'NLSN', 'MRO', 'ABMD', 'CTLT', 'PXD', 'ATVI', 'DISCA', 'FLIR', 'TWTR', 'HOLX', 'DISCK', 'DRE', 'DISH', 'DAY', 'CERN', 'MXIM']: No data found, symbol may be delisted
+['IPG', 'K', 'HBI', 'CTRA', 'CMA', 'EA', 'LEG', 'SEE', 'AVB']: possibly delisted; no price data found  (period=3mo)
+[data] yfinance 600/626 -> 564 ok
 $JWN: No data found, symbol may be delisted
+$ARNC: No data found, symbol may be delisted
+$ETFC: No data found, symbol may be delisted
 $XEC: No data found, symbol may be delisted
 $AGN: No data found, symbol may be delisted
-$ARNC: No data found, symbol may be delisted
+$WCG: No data found, symbol may be delisted
+$CXO: No data found, symbol may be delisted
+$RTN: No data found, symbol may be delisted
 $NBL: No data found, symbol may be delisted
 $TIF: No data found, symbol may be delisted
-$CXO: No data found, symbol may be delisted
-$WCG: No data found, symbol may be delisted
 
 10 Failed downloads:
-['RTN', 'ETFC', 'JWN', 'XEC', 'AGN', 'ARNC', 'NBL', 'TIF', 'CXO', 'WCG']: No data found, symbol may be delisted
-[data] yfinance 629/629 -> 583 ok
-[data] after yfinance: 583 ok, 52 left for direct download, 41s
-[data] 0/52 symbols, 51s
-[data] fetched 583 symbols ({'yfinance': 583}); failed 52: ['AVB', 'EA', 'CTRA', 'HOLX', 'DAY', 'K', 'IPG', 'WBA', 'HES', 'JNPR', 'DFS', 'CTLT', 'MRO', 'CMA', 'PXD']
+['JWN', 'ARNC', 'ETFC', 'XEC', 'AGN', 'WCG', 'CXO', 'RTN', 'NBL', 'TIF']: No data found, symbol may be delisted
+[data] yfinance 626/626 -> 580 ok
+[data] after yfinance: 580 ok, 52 left for direct download, 30s
+[data] 0/52 symbols, 40s
+[data] fetched 580 symbols ({'yfinance': 580}); failed 52: ['AVB', 'EA', 'CTRA', 'HOLX', 'DAY', 'K', 'IPG', 'WBA', 'HES', 'JNPR', 'DFS', 'CTLT', 'MRO', 'CMA', 'PXD']
 [tiingo] history for 0/0 tried (6 still missing, 6 unknown to Tiingo); HTTP {}
-[run] data health 100% (503/503), last date 2026-12-21, 99s
-[run] prices ready (1780, 631), 99s
+[run] data health 100% (503/503), last date 2026-12-21, 84s
+[run] prices ready (1780, 631), 84s
 [src] fundamentals computed for 503 companies
-[run] extra sources ready 214s: {'SEC financial statements': 503, 'SEC 8-K filings': 97123, 'Wikipedia page views': 438, 'FRED / CBOE macro series': 3}
+[run] extra sources ready 153s: {'SEC financial statements': 503, 'SEC 8-K filings': 97123, 'Wikipedia page views': 438, 'FRED / CBOE macro series': 3}
 [replay] 212 decision weeks 2022-12-09..2026-12-21
-[run] replay done 229s
-[check] Nasdaq cross-check: 0/90 stocks, 0 closes, agreement None
-[src] headlines for 501/503 stocks
+[run] replay done 165s
+[check] Nasdaq cross-check: 0/89 stocks, 0 closes, agreement None
+[src] headlines for 502/503 stocks
 [run] done: last data 2026-12-21, seal: not due (current list ends 2026-12-23), graded 0, ledger problems 0
-status=success run=50880278344 utc=2026-12-21T19:36:07Z
+status=success run=50956702232 utc=2026-12-22T02:53:17Z
