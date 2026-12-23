@@ -1,5 +1,5 @@
 {
-"fetched_utc": "2026-12-23T01:28:34",
+"fetched_utc": "2026-12-23T09:04:58",
 "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
 "members": {
 "MMM": {
@@ -91,13 +91,6 @@
 "sector": "Materials",
 "sub_industry": "Specialty Chemicals",
 "start": "2016-07-01",
-"end": null
-},
-"ARE": {
-"name": "Alexandria Real Estate Equities",
-"sector": "Real Estate",
-"sub_industry": "Office REITs",
-"start": "2017-03-20",
 "end": null
 },
 "ALGN": {
@@ -679,6 +672,13 @@
 "sector": "Communication Services",
 "sub_industry": "Cable & Satellite",
 "start": "2016-09-08",
+"end": null
+},
+"LNG": {
+"name": "Cheniere Energy",
+"sector": "Energy",
+"sub_industry": "Oil & Gas Storage & Transportation",
+"start": "2026-12-21",
 "end": null
 },
 "CVX": {
@@ -2242,13 +2242,6 @@
 "start": "1993-07-29",
 "end": null
 },
-"MOS": {
-"name": "Mosaic Company (The)",
-"sector": "Materials",
-"sub_industry": "Fertilizers & Agricultural Chemicals",
-"start": "2011-09-26",
-"end": null
-},
 "MSI": {
 "name": "Motorola Solutions",
 "sector": "Information Technology",
@@ -2758,6 +2751,13 @@
 "sector": "Industrials",
 "sub_industry": "Electrical Components & Equipment",
 "start": "2000-03-12",
+"end": null
+},
+"ROIV": {
+"name": "Roivant Sciences",
+"sector": "Health Care",
+"sub_industry": "Biotechnology",
+"start": "2026-12-21",
 "end": null
 },
 "ROL": {
@@ -3525,6 +3525,20 @@
 }
 },
 "removed": {
+"ARE": {
+"name": "Alexandria Real Estate Equities",
+"sector": "Unknown",
+"sub_industry": "",
+"start": null,
+"end": "2026-12-21"
+},
+"MOS": {
+"name": "Mosaic",
+"sector": "Unknown",
+"sub_industry": "",
+"start": null,
+"end": "2026-12-21"
+},
 "TECH": {
 "name": "Bio-Techne",
 "sector": "Unknown",
